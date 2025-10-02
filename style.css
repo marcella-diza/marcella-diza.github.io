@@ -1,0 +1,56 @@
+       /* ======== BODY GRADIENT ======== */
+       body {
+           background: #2A7B9B;
+           background: linear-gradient(90deg, #0000CD, #4169E1, #87CEFA);
+           min-height: 100vh;
+           background-attachment: fixed; /* gradient tetap saat scroll */
+           background-size: cover;
+       }
+
+       /* ======== NAVBAR STYLE ======== */
+       .navbar {
+           background: linear-gradient(90deg, #007bff, #6610f2);
+       }
+       .navbar-brand, .navbar-nav .nav-link {
+           color: #fff !important;
+           font-weight: 600;
+           transition: 0.3s;
+       }
+       .navbar-nav .nav-link:hover {
+           color: #ffe082 !important;
+       }
+
+       /* ======== GAMBAR HOVER ======== */
+       img {
+           transition: transform .4s ease, box-shadow .4s ease;
+           border-radius: 20px;
+       }
+       img:hover {
+           transform: scale(1.05);
+           box-shadow: 0 0 20px rgba(255,255,255,.4);
+       }
+
+       /* ======== FOOTER ======== */
+       footer {
+           background: #222;
+           color: #fff;
+       }
+
+       /* ======== FORM ======== */
+       .form-control:focus {
+           border-color: #6610f2;
+           box-shadow: 0 0 0 0.2rem rgba(102,16,242,.25);
+       }
+
+       /* ======== HUBUNGI SAYA CARD ======== */
+       #hubungi-saya .card {
+           background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+           border: none;
+       }
+       #hubungi-saya .btn {
+           transition: transform .3s, box-shadow .3s;
+       } 
+       #hubungi-saya .btn:hover {
+           transform: scale(1.08);
+           box-shadow: 0 0 15px rgba(255,255,255,.4);
+       }
